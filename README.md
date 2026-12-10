@@ -22,4 +22,4 @@ We put watchable AI agents into real work: every step is recorded, and risky act
 - Website: [insightflo.si](https://insightflo.si)
 - Company profile: [insightflo.si/company](https://insightflo.si/company)
 - LinkedIn: [linkedin.com/company/insightflo-co](https://www.linkedin.com/company/insightflo-co)
-- Contact: teo@insightflo.co
+- Contact: inflo@insightflo.si
