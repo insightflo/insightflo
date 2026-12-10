@@ -2,16 +2,24 @@
 
 AI software startup in Seoul, founded June 2025. Business registration no. 820-09-03326.
 
-We build a **visual workflow automation platform** where AI agents execute and manage business workflows — composed visually, with execution tracking, retry/resume, and artifact verification (extended from the open-source [Paperclip](https://github.com/paperclip-ui/paperclip) base).
+We put watchable AI agents into real work: every step is recorded, and risky actions wait for a person. We also publish open-source tools that connect agents across machines.
 
 ## Products
 
-- **온보딩 (Manual Onboarding)** — AI-native daily news briefing. Research, drafting, publishing, and distribution run on a fully automated content pipeline. Live at [mock.co.kr](https://mock.co.kr)
-- **GEO/SEO audit agent** — diagnoses search-engine and generative-AI visibility issues and auto-generates prioritized fix reports (in development)
+- **[peers-bridge](https://github.com/insightflo/peers-bridge)** — self-hosted hub so OpenBot, Claude Code, Grok Bot, Hermes, and Codex can find each other, chat, and share files. Live at [peers-bridge.insightflo.si](https://peers-bridge.insightflo.si/)
+- **paperwork** — agent runtime with execution receipts and human approval, extended from open-source [Paperclip](https://github.com/paperclip-ui/paperclip). [insightflo.si](https://insightflo.si/)
+- **온보딩 (Manual Onboarding)** — AI-native daily news briefing. Research, drafting, publishing, and distribution run on an automated content pipeline. Live at [mock.co.kr](https://mock.co.kr)
+
+## Open source
+
+- **[chatgpt-codex-proxy](https://github.com/insightflo/chatgpt-codex-proxy)** — Anthropic-compatible `/v1/messages` proxy so Claude Code can use the ChatGPT Codex backend
+- **[claude-impl-tools](https://github.com/insightflo/claude-impl-tools)** — Claude Code skills and project-team toolkit
+- **[edu-deck-skills](https://github.com/insightflo/edu-deck-skills)** — Korean education decks from a single prompt
+- **[dgate](https://github.com/insightflo/dgate)** — local coding-agent orchestrator with a decision gate
 
 ## Links
 
-- Website: [insightflo.co](https://insightflo.co)
-- Company profile: [insightflo.co/company](https://insightflo.co/company)
+- Website: [insightflo.si](https://insightflo.si)
+- Company profile: [insightflo.si/company](https://insightflo.si/company)
 - LinkedIn: [linkedin.com/company/insightflo-co](https://www.linkedin.com/company/insightflo-co)
 - Contact: teo@insightflo.co
