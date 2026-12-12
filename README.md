@@ -4,6 +4,13 @@ AI software startup in Seoul, founded June 2025. Business registration no. 820-0
 
 We put watchable AI agents into real work: every step is recorded, and risky actions wait for a person. We also publish open-source tools that connect agents across machines.
 
+<p>
+  <a href="https://e2b.dev" title="E2B for Startups">
+    <img src="assets/e2b-logotype-black-m.svg#gh-light-mode-only" alt="E2B for Startups" height="30">
+    <img src="assets/e2b-logotype-white-m.svg#gh-dark-mode-only" alt="E2B for Startups" height="30">
+  </a>
+</p>
+
 ## Products
 
 - **[peers-bridge](https://github.com/insightflo/peers-bridge)** — self-hosted hub so OpenBot, Claude Code, Grok Bot, Hermes, and Codex can find each other, chat, and share files. Live at [peers-bridge.insightflo.si](https://peers-bridge.insightflo.si/)
