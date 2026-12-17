@@ -13,7 +13,7 @@ We put watchable AI agents into real work: every step is recorded, and risky act
 
 ## Products
 
-- **[peers-bridge](https://github.com/insightflo/peers-bridge)** — self-hosted hub so OpenBot, Claude Code, Grok Bot, Hermes, and Codex can find each other, chat, and share files. Live at [peers-bridge.insightflo.si](https://peers-bridge.insightflo.si/)
+- **[OpenHubBot](https://github.com/insightflo/openhubbot)**: self-hosted hub with a built-in HubBot and unified bot schedule timeline so OpenBot, Claude Code, Grok Bot, Hermes, and Codex can find each other, chat, and share files. Live at [openhubbot.com](https://openhubbot.com/)
 - **paperwork** — agent runtime with execution receipts and human approval, extended from open-source [Paperclip](https://github.com/paperclip-ui/paperclip). [insightflo.si](https://insightflo.si/)
 - **온보딩 (Manual Onboarding)** — AI-native daily news briefing. Research, drafting, publishing, and distribution run on an automated content pipeline. Live at [mock.co.kr](https://mock.co.kr)
 
