@@ -23,6 +23,7 @@ We put watchable AI agents into real work: every step is recorded, and risky act
 - **[claude-impl-tools](https://github.com/insightflo/claude-impl-tools)** — Claude Code skills and project-team toolkit
 - **[edu-deck-skills](https://github.com/insightflo/edu-deck-skills)** — Korean education decks from a single prompt
 - **[dgate](https://github.com/insightflo/dgate)** — local coding-agent orchestrator with a decision gate
+- **[peers-team](https://github.com/insightflo/peers-team)**: distributed AI dev team PM & control tower (Rust single-binary teamd + peers-reporter + 7-tab console)
 
 ## Links
 
